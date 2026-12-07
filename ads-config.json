@@ -1,3 +1,5 @@
 {
-  "ads_enabled": true
+  "ads_enabled": true,
+  "galaxy_ads_enabled": false,
+  "web_ads_enabled": false
 }
